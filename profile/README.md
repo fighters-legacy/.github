@@ -14,7 +14,7 @@ notes for how that works.
 |---|---|
 | [`fighters-legacy`](https://github.com/fighters-legacy/fighters-legacy) | The engine + game client and dedicated server. |
 | [`fl-base-pack`](https://github.com/fighters-legacy/fl-base-pack) | The free default content pack — makes the game playable with no purchase. |
-| [`fa-content`](https://github.com/fighters-legacy/fa-content) | Fighters Anthology-inspired content pack. |
+| [`fa-bridge`](https://github.com/fighters-legacy/fa-bridge) | Bridges the user's own Fighters Anthology install into locally cached engine assets. |
 
 ## Links
 
